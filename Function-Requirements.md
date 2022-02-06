@@ -7,4 +7,4 @@ ID | Requirement | Priority | Comment
 3 | Users should be able to browse info on their profile and loans and 401k plan restrictions | High | None
 4 | Users should be able to update info on their profile and loans and 401k plan restrictions if any| High | None
 5 | Users should be able to determine availability of loans and calculate amount available to them | High | None
-6 | Users should be able to delete info for past loans | Low | None
+6 | Users should be able to delete outdated info on their profile loans and 401k plan restrictions | Low | None
